@@ -1,13 +1,15 @@
 # Python, DSA & AI/ML Journey
 
-MCA student at Chaudhary Charan Singh University (CCSU), documenting consistent learning, problem-solving, and practical projects.
-
-## Focus Areas
-- **Python:** Core Programming, clean scripting, and working with data
-- **Data Structures & Algorithms:** Arrays, string, recursion, trees, graphs, and dynamic programming
-- **AI / Machine Learning:** Data preprocessing, model building, evaluation, and practical apps
+A structured learning log and practice repository documenting my **MCA (CCSU)** journey across **Python,** **Data Structures & Algorithms (DSA)**, and **AI/ML**.
 
 ## Repository Structure
-  - "python/" - Python practice scripts and exercises
-  - "dsa/" - Problem-solving notes and implementations
-  - "ml/" - Experiments, notebooks, and mini-projects
+
+- python/ — Core Python scripts, fundamentals, and clean coding practices
+- dsa/ — Data structures, algorithms, and problem-solving implementations
+- ml/ — Machine learning workflows, experiments, and mini-projects
+
+## Goals
+
+- Build strong programming and problem-solving habits through consistent commits
+- Document practical implementations clearly for future reference and collaboration
+- Progress steadily toward software engineering and AI/ML roles
