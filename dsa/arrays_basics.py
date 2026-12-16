@@ -6,6 +6,16 @@ def find_element(arr: list[int], target: int) -> int:
     return -1
 
 
+def find_max(arr: list[int]) -> int:
+    """Return the largest element in a non-empty list."""
+    if not arr:
+        raise ValueError("Array cannot be empty")
+    max_val = arr[0]
+    for num in arr[1:]:
+        max_val = max(max_val, num)
+    return max_val
+
+
 def main() -> None:
     numbers = [10, 25, 40, 55, 70]
     target = 40
