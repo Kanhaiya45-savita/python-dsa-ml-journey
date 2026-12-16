@@ -15,5 +15,5 @@ def main() -> None:
         print(f"{step}. {stage}")
 
 
-if _name_ == "_main_":
+if __name__ == "__name__":
     main()
